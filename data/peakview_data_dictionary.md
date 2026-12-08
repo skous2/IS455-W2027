@@ -30,3 +30,14 @@ The file was pulled on **January 2, 2027**, the day after that 92-day window clo
 
 - A subscriber who cancelled has no logins after their cancellation date.
 - There are no missing values except the blanks described above.
+
+## January 2027 files for Module 10
+
+`peakview_subscribers_2027-01-01.csv` has 2,576 rows, one for every subscriber active on **January 1, 2027**. It has the first 11 columns above, measured as of January 1 instead of October 1, and none of the four outcome columns. It differs from the October file in four ways.
+
+- Subscribers who cancelled between October and December are gone, and 400 subscribers who signed up since October 1 are new. `signup_date` now runs to December 21, 2026.
+- Peakview launched a cheaper plan in October, so `plan` has a fourth value, `Ad-Supported` at $4.99 a month (220 subscribers).
+- The hours columns cover December 2–31 and November 2–December 1, so they reflect holiday viewing. Hours now reach 140, and `days_since_last_login` reaches 321.
+- `age` is blank for 7 subscribers who signed up in December, after the sign-up form made it optional.
+
+`peakview_subscribers_outcomes_2027-02-01.csv` was pulled on **February 1, 2027**. It has two columns for the same 2,576 subscribers, `subscriber_id` and `next_login_date`, the subscriber's first login from January 2 through January 31, 2027. `next_login_date` is blank for the 903 subscribers with no login in that window.

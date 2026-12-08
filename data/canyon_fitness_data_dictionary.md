@@ -30,3 +30,14 @@ The file was pulled on **January 2, 2027**, the day after that 92-day window clo
 
 - A member who cancelled has no check-ins after their cancellation date.
 - There are no missing values except the blanks described above.
+
+## January 2027 files for Module 10
+
+`canyon_fitness_members_2027-01-01.csv` has 2,226 rows, one for every member active on **January 1, 2027**. It has the first 11 columns above, measured as of January 1 instead of October 1, and none of the four outcome columns. It differs from the October file in four ways.
+
+- Members who cancelled between October and December are gone, and 350 members who joined since October 1 are new. `join_date` now runs to December 21, 2026.
+- Canyon's new gym in Draper began signing up members in October, so `home_gym` has a fifth value, `Draper` (140 members).
+- The visit columns cover December 2–31 and November 2–December 1, so they reflect the holiday season. `days_since_last_visit` now reaches 281.
+- `age` is blank for 7 members who joined in December, after the sign-up form made it optional.
+
+`canyon_fitness_members_outcomes_2027-02-01.csv` was pulled on **February 1, 2027**. It has two columns for the same 2,226 members, `member_id` and `next_visit_date`, the member's first check-in from January 2 through January 31, 2027. `next_visit_date` is blank for the 716 members with no check-in in that window.
